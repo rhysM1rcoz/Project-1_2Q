@@ -1,0 +1,200 @@
+
+/* Styles for the body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif; 
+  color: #333; /* font color */
+  background: #ffffff; 
+}
+
+header {
+  position: sticky; /* Sticks the header to the top of page when scrolling */
+  top: 0; /* Sticky position top */
+  background: #1E3D59; /* Dark blue background */
+  border-bottom: 1px solid #ccc; /*line to separate header */
+  display: flex; /* Layout children elements side by side */
+  align-items: center; /* center items */
+  justify-content: space-between; /* space between logo and nav */
+  padding: 10px 24px; /* Padding inside */
+  z-index: 10;
+}
+
+/* styles for logo */
+.logo a {
+  text-decoration: none; /* Remove underline */
+  color: white; /* White text */
+}
+
+/* Navigation links */
+nav a {
+  margin: 0px 8px 10px 8px; /* Space around each link */
+  text-decoration: none; /* remove underline */
+  color: #1E3D59; /* Dark blue text */
+  font-size: 18px; /* Larger text */
+  border: 1px solid #1E3D59;
+  border-radius: 3px;
+  background: #f5f1e9;
+  transition: 0.3s ease;
+  display: inline-block;
+  padding: 4px 8px; /* Added padding to match button style */
+}
+
+/* Headings styles */
+h1, h2 {
+  margin-top: 32px; /* Space above headings */
+  font-size: 2em; /* Bigger font size */
+  font-weight: bold; /* Make text thick */
+}
+
+/*class for bold text */
+.bold {
+  font-weight: bold;
+}
+
+/* Footer text link styles */
+.footerfoot a, .footerfoot span {
+  text-decoration: none; /* No underline */
+  color: white; /* White text */
+}
+
+/* Learn more link color */
+.learnmore a {
+  text-decoration: none; /* No underline */
+  color: blue; /* Blue text */
+}
+
+/* Footer styles */
+footer {
+  border-top: 1px solid #ccc;
+  gap: 12px; 
+  text-align: center; 
+  margin-top: 32px; /* Margin above */
+  padding: 2px 24px; /* Padding inside */
+  background: #1E3D59; /* Dark blue background */
+}
+
+/* Footer navigation margin */
+.footer-nav {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* styles the title page */
+.margin-problem {
+  margin-top: 50px;
+  padding: 20px;
+  border-bottom: black solid 2px;
+}
+
+/* styles like the other pages so its uniform */
+.actions-section, .statistics-section { 
+  margin: 32px auto;
+  max-width: 1050px;
+  padding: 20px;
+  background: #f5f1e9; 
+  border-radius: 8px;
+}
+
+/* same styles as other pages for uniformity */
+.background-section {
+  margin: 32px auto; 
+  max-width: 1050px; 
+  padding: 20px;
+  background: #f5f1e9; 
+  border-radius: 8px; 
+  display: flex;
+  gap: 32px;
+}
+
+.intro-content, .background-content {
+  flex: 1; 
+}
+
+/* sort of a wrapper */
+.intro-image, .bg-images {
+  flex: 1;
+  display: flex; 
+  align-items: center; 
+}
+
+/* styles all the images so its not too big */
+.intro-image img, .bg-images img, .help-images img {
+  max-width: 100%; 
+  height: auto; 
+  object-fit: contain; 
+  border-radius: 8px; 
+  display: block;
+  margin: 0 auto;
+}
+
+/* Style for the reversed section */
+.reversed-section {
+  flex-direction: row-reverse;
+}
+
+/* Read More button styling */
+.read-more {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #1E3D59; 
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-size: 16px;
+  transition: 1s;
+}
+
+
+/* Pseudo classes */
+.read-more:hover { /* changes the size and bg color when the user hovers */
+  background: #2b567e;
+  transform: scale(1.2);
+}
+
+nav a:hover { /* changes the bg color and moves the chosen one up when the user hovers */
+  transform: translateY(-5px);
+  background-color: #ffc067;
+  color: black;
+}
+
+.logo a:active { /* changes the bg color when the user clicks on the logo */
+  color: orange;
+}
+
+div p:last-of-type{ /* changes the font of the last p in every div */
+  font-style: italic;
+}
+
+/* styles are different when a user hovers on the nav links */
+nav a:focus {
+  outline: 2px solid #FFC067;
+  outline-offset: 2px;
+}
+
+/* sprites */
+
+/* icon 1 linked in */
+.icons {
+	background: url('spritez.png') no-repeat -452px -32px;
+	width: 32px;
+	height: 32px;
+}
+
+/* icon 2 messenger */
+.icon2 {
+  background: url('spritez.png') no-repeat -200px -80px;
+	width: 32px;
+	height: 32px;
+}
+
+/* sort of a wrapper */
+.socmed {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  width: fit-content;
+}

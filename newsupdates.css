@@ -1,0 +1,227 @@
+/* Styles for the body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif; 
+  color: #333; /* font color */
+  background: #ffffff; 
+}
+
+header {
+  position: sticky; /* Sticks the header to the top of page when scrolling */
+  top: 0; /* Sticky position top */
+  background: #1E3D59; /* Dark blue background */
+  border-bottom: 1px solid #ccc; /*line to separate header */
+  display: flex; /* Layout children elements side by side */
+  align-items: center; /* center items */
+  justify-content: space-between; /* space between logo and nav */
+  padding: 10px 24px; /* Padding inside */
+  z-index: 1;
+}
+
+/* styles for logo */
+.logo a {
+  text-decoration: none; /* Remove underline */
+  color: white; /* White text */
+}
+
+/* Navigation links */
+nav a {
+  margin: 0px 8px 10px 8px; /* Space around each link */
+  text-decoration: none; /* remove underline */
+  color: #1E3D59; /* Dark blue text */
+  font-size: 18px; /* Larger text */
+  border: 1px solid #1E3D59;
+  border-radius: 3px;
+  background: #f5f1e9;
+  transition: 0.3s ease;
+  display: inline-block;
+  padding: 4px 8px; /* Added padding to match button style */
+}
+
+.bold {
+  font-weight: bold;
+}
+
+/* Footer text link styles */
+.footerfoot a, .footerfoot span {
+  text-decoration: none; /* No underline */
+  color: white; 
+}
+
+/* Footer styles */
+footer {
+  border-top: 1px solid #ccc;
+  gap: 12px; 
+  text-align: center; 
+  margin-top: 32px; /* Margin above */
+  padding: 2px 24px; /* Padding inside */
+  background: #1E3D59; /* Dark blue background */
+}
+
+/* Footer navigation margin */
+.footer-nav {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Headings styles */
+h1, h2 {
+  margin-top: 32px;
+  font-size: 2em; 
+  font-weight: bold; 
+}
+
+/* Styles for the main page title */
+.margin-news {
+  margin-top: 50px;
+  padding: 20px;
+  border-bottom: black solid 2px;
+}
+
+/* Styles for each section */
+.news-section {
+  margin: 32px auto;
+  max-width: 1050px;
+  padding: 20px;
+}
+
+.news-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1E3D59;
+  font-size: 1.8em;
+}
+
+/* sort of a wrapper / container */
+.news-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+/* styles for each card */
+.news-card {
+  flex: 1;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+  border: 1px solid #eee;
+  transition: transform 0.2s;
+}
+
+/* styles for the imgs in the news cards */
+.news-card img {
+  width: 100%; 
+  height: 100%; 
+  border-radius: 4px;
+}
+
+/* h3 styles for the news cards */
+.news-card h3 {
+  font-size: 1.1em;
+  margin: 10px 0 5px;
+  color: #1E3D59;
+}
+
+/* styles for the p in the news cards */
+.news-card p {
+  font-size: 0.9em;
+  line-height: 1.4;
+  color: #555;
+  overflow: hidden;
+}
+
+/* styles for the read more buttons */
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #FFC067; 
+  font-weight: bold;
+}
+
+/* CEO section styles */
+.ceo-section {
+  display: flex;
+  margin: 40px auto; 
+  max-width: 1050px;
+  padding: 40px 20px;
+  background: #f5f1e9;
+  border-radius: 8px;
+  gap: 40px;
+  align-items: center;
+}
+
+
+.ceo-text {
+  flex: 1;
+}
+
+/* text style */
+.ceo-text h2 {
+  margin-top: 0;
+  text-align: left;
+}
+
+/* makes the img fit */
+.ceo-img img {
+  width: 250px; 
+  height: 250px; 
+  object-fit: cover; 
+  border-radius: 8px;
+}
+
+
+/* pseduo classes */
+nav a:hover {
+  transform: translateY(-5px);
+  background-color: #ffc067;
+  color: black;
+}
+
+/* changes style when logo is active */
+.logo a:active {
+  color: orange;
+}
+
+.news-card:hover {
+  transform: translateY(-5px); /* this lifts the card slightly */
+  box-shadow: 0 8px 10px rgb(0, 0, 0, 0.15); /* shadow on hover */
+}
+
+.read-more:hover {
+  color: #1E3D59; /* changes link color on hover */
+  text-decoration: underline;
+}
+
+nav a:focus {
+  outline: 2px solid #FFC067; 
+  outline-offset: 2px;
+}
+
+/* sprites */
+
+/* icon 1 linked in */
+.icons {
+	background: url('spritez.png') no-repeat -452px -32px;
+	width: 32px;
+	height: 32px;
+}
+
+/* icon 2 messenger */
+.icon2 {
+  background: url('spritez.png') no-repeat -200px -80px;
+	width: 32px;
+	height: 32px;
+}
+
+/* sort of a wrapper */
+.socmed {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  width: fit-content;
+}
